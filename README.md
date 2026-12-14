@@ -1,3 +1,5 @@
+<img alt="Phone Wint Tun holding a Myanmar offering arrangement while looking at a laptop" src="assets/profile-animation.svg" width="100%">
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/terminal-dark.svg">
   <img alt="Profile.cs - Phone Wint Tun, Software Engineering undergraduate at UCSY" src="assets/terminal-light.svg" width="100%">
